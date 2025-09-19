@@ -1,0 +1,166 @@
+   /*  this removes default spacing (margin and padding)  */
+   * {
+     margin: 0;
+     padding: 0;
+   }
+
+   /*  this is styling for the whole page  */
+   body {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     background: #A3CCDA;
+     text-align: center;
+     /* here is how we center-align the entire text  */
+     color: black;
+   }
+
+   /*   this is the main title (h1) style  */
+   h1 {
+     font-size: 4vh;
+     margin-top: 2vh;
+   }
+
+   /*  this is the subheading (h2) style  */
+   h2 {
+     margin-top: 2vh;
+     padding: 1em;
+   }
+
+   /*  here we are styling all the buttons in the game  */
+   button {
+     background: #FCB53B;
+     /*  giving it orange-yellow background color  */
+     border: none;
+     /*  this removes default border  */
+     padding-top: 1em;
+     padding-bottom: 1em;
+     padding-left: 2em;
+     padding-right: 2em;
+     margin-top: 2em;
+     margin-bottom: 2em;
+     margin-left: 1em;
+     margin-right: 1em;
+     border-radius: 10px;
+     /*  it makes the corner round  */
+     cursor: pointer;
+     /*  the cursor turns to pointer when hovering  */
+   }
+
+   /*  this is the styling for input field (where player enters name)  */
+   input {
+     padding: 1em;
+     width: 70vw;
+     max-width: 21vw;
+     /*  but not more than 21% of the width  */
+     border-radius: 10px;
+     /*  this gives the input rounded corner  */
+     border: none;
+     margin: 2vh 0;
+   }
+
+   /*  this class is for each screen (like intro, name input, rules, etc)  */
+   .screen {
+     display: none;
+     /* here is how, by default all the screens are hidden  */
+     min-height: 80vh;
+     flex-direction: column;
+     /* this stacks content vertically  */
+     justify-content: center;
+     align-items: center;
+   }
+
+   /*  this class is added to the currently active screen  */
+   .active {
+     display: flex;
+     /*  this makes the screen visible and uses flex layout   */
+   }
+
+   /*  margin for game area container  */
+   #gameintro {
+     margin-top: 3vh;
+   }
+
+   /*  this is the scoreboard and other detail styling  */
+   #details {
+     display: flex;
+     justify-content: space-between;
+     margin-top: 2vh;
+     margin-bottom: 2vh;
+     font-size: 1em;
+     padding-left: 2vw;
+     padding-right: 2vw;
+   }
+
+   /*  this is the game area where the game is played  */
+   #gamearea {
+     margin: auto;
+     /* it helps center the game area  */
+     width: 60vw;
+     max-width: 38vw;
+     height: 70vh;
+     border: 5px solid #FCB53B;
+     border-radius: 10px;
+     /*  here is how we can have rounded corners  */
+     position: relative;
+     /* position relative, so child elements can be positioned inside  */
+     overflow: hidden;
+     /*  anything outside the box is hidden */
+     /*this sets the background image for the game area  */
+     background: url("images/background.jpg");
+     background-position: center;
+     background-size: cover;
+     background-repeat: no-repeat;
+   }
+
+   /*  this is the character gian  */
+   #gian {
+     position: absolute;
+     /* it allows free positioning inside gamearea  */
+     bottom: 3%;
+     /*it places gian a litle above the bottom */
+     width: 12%;
+     /* it sets the width of gian */
+     aspect-ratio: 3/4;
+     /* this keeps width to height ratio 3:4  */
+     /*  gian's image  */
+     background: url("images/gian.png");
+     background-position: center;
+     background-size: contain;
+     background-repeat: no-repeat;
+     left: 44%;
+   }
+
+   /*  this class is for the food that falls in the game  */
+   .food {
+     position: absolute;
+     top: 0;
+     /* it starts at the very top of game area  */
+     width: 7%;
+     /* this is the size of the food item  */
+     aspect-ratio: 1/1;
+     /* this makes it square  */
+     background-size: contain;
+     background-repeat: no-repeat;
+   }
+
+   /*  this is the styling for rules box  */
+   .rules {
+     background: beige;
+     border-radius: 10px;
+     /* so that we  can have rounded corners  */
+     padding-top: 2vh;
+     padding-bottom: 2vh;
+     padding-left: 2vw;
+     padding-right: 2vw;
+     text-align: left;
+     margin-top: 2vh;
+     margin-bottom: 2vh;
+     margin-left: auto;
+     margin-right: auto;
+     max-width: 60vw;
+   }
+
+   /*  this is the styling for messages shown during the game */
+   #message {
+     margin-top: 2vh;
+     font-weight: bold;
+   }

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gian's Food Adventure</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- this links to the external css file for styling -->
+</head>
+
+<body>
+  <header>
+    <h1>Gian's Food Adventure</h1>
+    <audio id="backgroundmusic" src="audio/audio.mp3" loop></audio>
+    <!-- this adds background music to the game and loops it  -->
+  </header>
+
+  <main>
+    <!-- this is the first screen shown when the game starts  -->
+    <section id="introduction" class="screen active">
+      <h2>This game is created by Kisaa Zehra & Kaneez Fatima</h2>
+      <p>Students of Consulnet Corporation</p>
+      <button id="btn-next">Next</button>
+    </section>
+
+    <!-- This screen asks the player to enter their name  -->
+    <section id="nameofplayer" class="screen">
+      <h2>Enter your name</h2>
+      <input id="playername" type="text" placeholder="Enter your name here">
+      <button id="btn-submit">Submit</button>
+    </section>
+
+    <!-- This screen shows the rule of the game -->
+    <section id="rules" class="screen">
+      <h2>Rules</h2>
+      <article class="rules">
+        <h3>Game Rules</h3>
+        <p>Gian eats junk food and gets fatter.</p>
+        <p>Each level, food falls faster.</p>
+        <p>Miss more than 5 items = Game Over.</p>
+        <p>Survive all 3 levels to win the game.</p>
+      </article>
+      <button id="btn-continue">Continue</button>
+    </section>
+
+    <!-- this is the level screen -->
+    <section id="level" class="screen">
+      <h2 id="levellabel">Level 1</h2>
+      <!-- This will update with level number  -->
+      <p id="leveldescription">Catch junk food!</p>
+      <button id="btn-startlevel">Start Level</button>
+    </section>
+    <!-- This is the main game screen where the player catches food -->
+    <section id="gameintro" class="screen">
+      <aside id="details">
+        <!-- This shows the scoreboard  -->
+        <section id="scoreboard">
+          <h3>Scoreboard</h3>
+          Player: - | Level: - | Score: 0 | Missed: 0
+        </section>
+      </aside>
+      <!-- This is the main area where game runs  -->
+      <section id="gamearea">
+        <section id="gian">
+        </section>
+      </section>
+      <!-- This shows message during the game -->
+      <section id="message">
+        <h3>Game Message</h3>
+      </section>
+    </section>
+
+    <!-- This screen appears when the game ends -->
+    <section id="final" class="screen">
+      <h2 id="finalheader">Game Over</h2>
+      <!-- This is the final screen -->
+      <section id="finalresult">
+        <h3>Result</h3>
+      </section>
+      <!-- This is the button to restart the whole game -->
+      <button id="btn-restart">Play Again</button>
+    </section>
+  </main>
+  <!-- This is the footer of the game -->
+  <footer>
+    <p>Gian's Food Adventure by Kisaa and Kaneez</p>
+  </footer>
+  <!-- This is the external Javascript file that runs all the game logic -->
+  <script src="script.js"></script>
+</body>
+
+</html>
